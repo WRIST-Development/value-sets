@@ -4,7 +4,7 @@
   "name": "SnfLocalFormularyStatusProvisional",
   "title": "SNF local formulary status (provisional codes)",
   "status": "draft",
-  "description": "The formulary category on a local formulary: the seven national categories, plus interim values used before a local decision. The interim values are local only and never appear in national content (D33). Their names are provisional until NHS England confirms them (Questions and Decisions log, Q16 and Q38).",
+  "description": "The formulary category on a local formulary: the seven national categories, plus interim values used before a local decision. The interim values are local only and never appear in national content (D33). Their names follow NHS England's feedback of 24 November 2026, which is not yet fully confirmed (Questions and Decisions log, Q16 and Q38).",
   "compose": {
     "include": [
       {
@@ -44,23 +44,23 @@
         "system": "https://ramseysystems.co.uk/fhir/CodeSystem/snf-provisional-local-interim-status",
         "concept": [
           {
-            "code": "pending",
-            "display": "Pending"
+            "code": "non-formulary-pending-decision",
+            "display": "Non-formulary – pending decision"
           },
           {
-            "code": "not-yet-assessed",
-            "display": "Not yet assessed"
+            "code": "non-formulary-not-yet-evaluated",
+            "display": "Non-formulary – not yet evaluated"
           }
         ]
       }
     ]
   },
-  "strength": "required",
   "system": "https://ramseysystems.co.uk/fhir/CodeSystem/snf-provisional-formulary-category",
+  "strength": "required",
   "_libraryMeta": {
-    "version": "1-build.0.0",
+    "version": "1-build.0.1",
     "createdAt": "2026-11-20T14:49:41.027113+00:00",
-    "updatedAt": "2026-11-20T14:49:41.027113+00:00",
+    "updatedAt": "2026-11-27T16:57:47.692969+00:00",
     "slug": "local-formulary-status",
     "collection": "WRIST-SNF-v2",
     "strength": "required"
